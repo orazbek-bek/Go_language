@@ -44,8 +44,7 @@ I keep the map for fast lookup by ID, and the slice only stores the insertion or
 
 ## 5. Checkpoint
 
-Self-check (the checkpoint practice in week 2 has not happened yet – replace this with the
-reviewer's comment if I attend it):
+Self-check (done on 18.12.2026 instead of a classmate review):
 
 1. `go run .` starts, the top menu works, `go vet ./...` reports nothing – OK.
 2. Library: adding B1 twice gives "book with ID B1 already exists"; borrowing B7 gives
@@ -54,7 +53,9 @@ reviewer's comment if I attend it):
 4. Bank: a deposit of 0 and a withdrawal of 150 with balance 100 are both refused; the history shows
    only the two successful operations – OK.
 5. Clearest name: `ListAvailableBooks` – it says exactly what it returns. Least clear name: `p` in
-   `Triangle.Area` – it is the semi-perimeter from Heron's formula, so I added a comment above the
-   method that explains it.
+   `Triangle.Area` – a one-letter name does not say that it is the semi-perimeter from Heron's
+   formula.
 
-What I changed after the self-check: <!-- write what you changed and commit it -->
+What I changed after the self-check: I renamed `p` to `semiPerimeter` in `Triangle.Area`
+(`shapes/shapes.go`) and split the formula over several lines so it is easier to read. I ran
+`go vet ./...` again and the 3-4-5 triangle still prints area 6.00 and perimeter 12.00.
