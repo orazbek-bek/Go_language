@@ -50,10 +50,13 @@ func (s Square) Area() float64 { return s.Side * s.Side }
 // Perimeter returns the perimeter of the square.
 func (s Square) Perimeter() float64 { return 4 * s.Side }
 
-// Area uses Heron's formula: sqrt(p(p-a)(p-b)(p-c)), p = half the perimeter.
+// Area uses Heron's formula: sqrt(s(s-a)(s-b)(s-c)), s = half the perimeter.
 func (t Triangle) Area() float64 {
-	p := t.Perimeter() / 2
-	return math.Sqrt(p * (p - t.SideA) * (p - t.SideB) * (p - t.SideC))
+	semiPerimeter := t.Perimeter() / 2
+	return math.Sqrt(semiPerimeter *
+		(semiPerimeter - t.SideA) *
+		(semiPerimeter - t.SideB) *
+		(semiPerimeter - t.SideC))
 }
 
 // Perimeter returns the sum of the three sides.
