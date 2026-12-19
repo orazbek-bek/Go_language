@@ -25,7 +25,7 @@ go vet ./...    # reports nothing
 
 ```
 assignment1/
-├── go.mod            module github.com/astanaera04-ai/assignment1
+├── go.mod            module github.com/orazbek-bek/assignment1
 ├── main.go           top-level menu: 1 Library, 2 Shapes, 3 Company, 4 Bank, 0 Exit
 ├── library/
 │   ├── library.go    Book, Library, NewLibrary, AddBook, BorrowBook, ReturnBook, ListAvailableBooks
