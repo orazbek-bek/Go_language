@@ -1,3 +1,3 @@
-module github.com/urazbek/assignment1
+module github.com/astanaera04-ai/assignment1
 
 go 1.22

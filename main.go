@@ -7,10 +7,10 @@ import (
 	"os"
 	"strings"
 
-	"github.com/urazbek/assignment1/bank"
-	"github.com/urazbek/assignment1/company"
-	"github.com/urazbek/assignment1/library"
-	"github.com/urazbek/assignment1/shapes"
+	"github.com/astanaera04-ai/assignment1/bank"
+	"github.com/astanaera04-ai/assignment1/company"
+	"github.com/astanaera04-ai/assignment1/library"
+	"github.com/astanaera04-ai/assignment1/shapes"
 )
 
 func main() {
